@@ -1,4 +1,4 @@
-// Fails when what a visitor downloads grows past the budget in BRIEF.md
+// Fails when what a visitor downloads grows past the budget
 import { readdirSync, readFileSync } from 'node:fs'
 import { gzipSync } from 'node:zlib'
 
