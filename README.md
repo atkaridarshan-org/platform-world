@@ -2,6 +2,8 @@
 
 An office at night, in 3D, where small characters run a DevOps platform. You ship a change and watch it go from desk to desk until it runs.
 
+**[Open the office](https://atkaridarshan-org.github.io/platform-world/)**, with your sound on.
+
 ![The whole office: five desks around the cluster, with the city behind the windows](docs/office.jpg)
 
 It shows how the platform of atkaridarshan-org works. The order of the steps, the rules and the quoted files come from its repositories. **All data is simulated:** nothing here talks to a real system.
