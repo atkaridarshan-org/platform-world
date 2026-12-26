@@ -78,7 +78,7 @@ test('opens and closes the details with the keyboard', async ({ page, browserNam
   const panel = page.getByRole('dialog', { name: 'Build' })
   await expect(panel).toContainText('platform-team')
   await expect(panel.getByRole('heading')).toBeFocused()
-  // The repositories are private, so a link would lead nowhere. src/night/page/links.test.ts has the other side of the setting.
+  // Links are off by default. src/night/page/links.test.ts has the other side of the setting.
   await expect(panel).toContainText('ci-workflows/.github/workflows/container-release.yml')
   await expect(panel.getByRole('link')).toHaveCount(0)
   await page.keyboard.press('Escape')
