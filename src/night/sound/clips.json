@@ -1,0 +1,477 @@
+{
+  "A small change for the bookstore.": {
+    "file": "say-a-small-change-for-the-bookstore",
+    "seconds": 1.62,
+    "mouth": "073499992218778214783841115321000"
+  },
+  "All checks pass. The duck agrees.": {
+    "file": "say-all-checks-pass-the-duck-agrees",
+    "seconds": 1.57,
+    "mouth": "09928314766211000299856453211000"
+  },
+  "Merged! Now Build gets the code.": {
+    "file": "say-merged-now-build-gets-the-code",
+    "seconds": 1.98,
+    "mouth": "0699886231000028895697217515140363211000"
+  },
+  "First, is the code valid?": {
+    "file": "say-first-is-the-code-valid",
+    "seconds": 1.36,
+    "mouth": "0089721138462159944732210000"
+  },
+  "No password for AWS is stored.": {
+    "file": "say-no-password-for-aws-is-stored",
+    "seconds": 1.56,
+    "mouth": "07817726509395997485233213211000"
+  },
+  "It all goes into one package, an image.": {
+    "file": "say-it-all-goes-into-one-package-an-image",
+    "seconds": 2.12,
+    "mouth": "0555796199568244541252033110006639931011000"
+  },
+  "Packed. It runs without admin rights.": {
+    "file": "say-packed-it-runs-without-admin-rights",
+    "seconds": 2.07,
+    "mouth": "015652001000783999946793356678643221032000"
+  },
+  "Build: “Catch this!”": {
+    "file": "say-build-catch-this",
+    "seconds": 0.71,
+    "mouth": "069315896210000"
+  },
+  "“It’s only a small change.”": {
+    "file": "say-it-s-only-a-small-change",
+    "seconds": 1.15,
+    "mouth": "008789823993127432100000"
+  },
+  "Trivy looks for security problems.": {
+    "file": "say-trivy-looks-for-security-problems",
+    "seconds": 1.81,
+    "mouth": "0196998951206525104787700664122211000"
+  },
+  "It reports three.": {
+    "file": "say-it-reports-three",
+    "seconds": 1.1,
+    "mouth": "0876911995240465322100"
+  },
+  "Syft lists what is inside.": {
+    "file": "say-syft-lists-what-is-inside",
+    "seconds": 1.13,
+    "mouth": "01805921589895453221000"
+  },
+  "cosign signs it. There is no key to steal.": {
+    "file": "say-cosign-signs-it-there-is-no-key-to-steal",
+    "seconds": 2.19,
+    "mouth": "01982578952655523200028839995015642103221100"
+  },
+  "It names the pipeline: ci-workflows.": {
+    "file": "say-it-names-the-pipeline-ci-workflows",
+    "seconds": 1.3,
+    "mouth": "06489989646116750253222100"
+  },
+  "A public log records it: Rekor.": {
+    "file": "say-a-public-log-records-it-rekor",
+    "seconds": 1.53,
+    "mouth": "0712493980497886239713614311000"
+  },
+  "The list of contents is signed and attached too.": {
+    "file": "say-the-list-of-contents-is-signed-and-attac",
+    "seconds": 2.6,
+    "mouth": "05894181169974762200843286667930009951374020127311000"
+  },
+  "Last, it gets a version.": {
+    "file": "say-last-it-gets-a-version",
+    "seconds": 1.46,
+    "mouth": "069988422001546828569843322000"
+  },
+  "It is ready in ECR.": {
+    "file": "say-it-is-ready-in-ecr",
+    "seconds": 1.4,
+    "mouth": "07895269778971783347643211000"
+  },
+  "Kargo sees the new version.": {
+    "file": "say-kargo-sees-the-new-version",
+    "seconds": 1.47,
+    "mouth": "019928942256620888518642211000"
+  },
+  "Kargo: “Dev should run this version.”": {
+    "file": "say-kargo-dev-should-run-this-version",
+    "seconds": 1.68,
+    "mouth": "0699932365239777572307872225431000"
+  },
+  "So Kargo writes it into Git.": {
+    "file": "say-so-kargo-writes-it-into-git",
+    "seconds": 1.74,
+    "mouth": "02751498299656562331869543055200000"
+  },
+  "Argo CD makes the cluster match Git.": {
+    "file": "say-argo-cd-makes-the-cluster-match-git",
+    "seconds": 1.59,
+    "mouth": "09597459379887651233723653002100"
+  },
+  "Before it may start, its image is checked.": {
+    "file": "say-before-it-may-start-its-image-is-checked",
+    "seconds": 2.19,
+    "mouth": "07509984774217555300028136999254201451000000"
+  },
+  "Kyverno: “Your signature, please.”": {
+    "file": "say-kyverno-your-signature-please",
+    "seconds": 1.9,
+    "mouth": "02696119958960157640001266543221000000"
+  },
+  "Signed by our pipeline. The cluster may fetch it.": {
+    "file": "say-signed-by-our-pipeline-the-cluster-may-f",
+    "seconds": 2.54,
+    "mouth": "036799959887013650232223100061197317986107402320000"
+  },
+  "The new version starts …": {
+    "file": "say-the-new-version-starts",
+    "seconds": 1.25,
+    "mouth": "05999826773664115321010000"
+  },
+  "It works, so the old one can stop.": {
+    "file": "say-it-works-so-the-old-one-can-stop",
+    "seconds": 1.83,
+    "mouth": "0856995012101778569938744631563210000"
+  },
+  "Live in dev, and nobody deployed it by hand.": {
+    "file": "say-live-in-dev-and-nobody-deployed-it-by-ha",
+    "seconds": 2.63,
+    "mouth": "03972789475331000019989956756140016755034320431111000"
+  },
+  "It works in dev. Let’s release.": {
+    "file": "say-it-works-in-dev-let-s-release",
+    "seconds": 1.7,
+    "mouth": "0659812599765410000492328553111100"
+  },
+  "Git tag v1.3.0 starts the same steps again.": {
+    "file": "say-git-tag-v-starts-the-same-steps-again",
+    "seconds": 2.66,
+    "mouth": "060148963599769304935732555440000269623348714121211000"
+  },
+  "Now scanned and signed.": {
+    "file": "say-now-scanned-and-signed",
+    "seconds": 1.15,
+    "mouth": "068963239897742532220000"
+  },
+  "This is a new build. The image in dev never goes to prod.": {
+    "file": "say-this-is-a-new-build-the-image-in-dev-nev",
+    "seconds": 3.26,
+    "mouth": "065423379996164322000005439999424783577515777282385312003522110000"
+  },
+  "Merged code goes to dev. Releases take their own lane.": {
+    "file": "say-merged-code-goes-to-dev-releases-take-th",
+    "seconds": 3.17,
+    "mouth": "0799942110298820576421424422100002979833642164057379886542111000"
+  },
+  "Kargo gives staging the new version.": {
+    "file": "say-kargo-gives-staging-the-new-version",
+    "seconds": 1.98,
+    "mouth": "0169927985008434357832887789507642211000"
+  },
+  "Argo CD updates staging to match Git.": {
+    "file": "say-argo-cd-updates-staging-to-match-git",
+    "seconds": 1.59,
+    "mouth": "09593494897065121682876642022100"
+  },
+  "Kyverno checks the signature every time.": {
+    "file": "say-kyverno-checks-the-signature-every-time",
+    "seconds": 2.29,
+    "mouth": "0059938999750245022334647312540671651142111100"
+  },
+  "It has to work in staging before prod.": {
+    "file": "say-it-has-to-work-in-staging-before-prod",
+    "seconds": 2.17,
+    "mouth": "06488328869930387426893278956139303842110000"
+  },
+  "Staging runs it. Prod has to wait.": {
+    "file": "say-staging-runs-it-prod-has-to-wait",
+    "seconds": 2.13,
+    "mouth": "0219872699867894331000069782542164553201000"
+  },
+  "It needs your approval: pull request #132.": {
+    "file": "say-it-needs-your-approval-pull-request",
+    "seconds": 1.18,
+    "mouth": "076599983568401861432100"
+  },
+  "You approved it.": {
+    "file": "say-you-approved-it",
+    "seconds": 0.97,
+    "mouth": "04989111887214312000"
+  },
+  "The new version goes into Git.": {
+    "file": "say-the-new-version-goes-into-git",
+    "seconds": 1.65,
+    "mouth": "0599951985275441764562300641001000"
+  },
+  "Argo CD starts the update.": {
+    "file": "say-argo-cd-starts-the-update",
+    "seconds": 1.72,
+    "mouth": "09977983369838543111773166820232000"
+  },
+  "Prod runs four pods. One is updated first.": {
+    "file": "say-prod-runs-four-pods-one-is-updated-first",
+    "seconds": 2.66,
+    "mouth": "017677368994127821342221210003999493068682006521110000"
+  },
+  "This careful first step is called a canary.": {
+    "file": "say-this-careful-first-step-is-called-a-cana",
+    "seconds": 2.37,
+    "mouth": "078311995095057622155410000793159772178764211000"
+  },
+  "The new pod gets about a quarter of the requests.": {
+    "file": "say-the-new-pod-gets-about-a-quarter-of-the",
+    "seconds": 2.48,
+    "mouth": "08999614877741067154874110599688335530084112112000"
+  },
+  "Two checks watch: release-health and test-traffic.": {
+    "file": "say-two-checks-watch-release-health-and-test",
+    "seconds": 1.87,
+    "mouth": "07567149650110018993692785520531110000"
+  },
+  "Errors in prod: 0 %.": {
+    "file": "say-errors-in-prod",
+    "seconds": 2.0,
+    "mouth": "06978727810754331000125999970442342101000"
+  },
+  "Both pass, so the other pods follow.": {
+    "file": "say-both-pass-so-the-other-pods-follow",
+    "seconds": 1.98,
+    "mouth": "0997003776521028888979115673305743211100"
+  },
+  "One at a time, so users notice nothing.": {
+    "file": "say-one-at-a-time-so-users-notice-nothing",
+    "seconds": 2.33,
+    "mouth": "05998577422544442000159589388339745217720311000"
+  },
+  "1.3.0 runs in prod, because you approved it.": {
+    "file": "say-runs-in-prod-because-you-approved-it",
+    "seconds": 3.54,
+    "mouth": "05999417982012777016852458878863788966630474322000081994896016830310000"
+  },
+  "You approved 1.3.0. It passed every check.": {
+    "file": "say-you-approved-it-passed-every-check",
+    "seconds": 2.53,
+    "mouth": "079039624997495106707433332300006179533736224100000"
+  },
+  "One pod of four gets it first.": {
+    "file": "say-one-pod-of-four-gets-it-first",
+    "seconds": 1.74,
+    "mouth": "04999824897402766337234005631121000"
+  },
+  "release-health sees failures.": {
+    "file": "say-release-health-sees-failures",
+    "seconds": 1.39,
+    "mouth": "0799861169401478314532110000"
+  },
+  "Operations: “11 % errors!”": {
+    "file": "say-operations-errors",
+    "seconds": 1.52,
+    "mouth": "4998667747931787620398754320000"
+  },
+  "Scans find known problems, not new bugs.": {
+    "file": "say-scans-find-known-problems-not-new-bugs",
+    "seconds": 2.26,
+    "mouth": "0139985208888873054313342100069629926421011000"
+  },
+  "The check fails, so the old version comes back.": {
+    "file": "say-the-check-fails-so-the-old-version-comes",
+    "seconds": 2.57,
+    "mouth": "0613690009764432100015988499744984565216772063100000"
+  },
+  "Nobody has to press a button for that.": {
+    "file": "say-nobody-has-to-press-a-button-for-that",
+    "seconds": 2.08,
+    "mouth": "079993977641025313004634619515404332110000"
+  },
+  "Operations: “0 % errors. Breathe.”": {
+    "file": "say-operations-errors-breathe",
+    "seconds": 2.34,
+    "mouth": "08987767409511976410487775543100009987764211000"
+  },
+  "But Git still asks for the bad version.": {
+    "file": "say-but-git-still-asks-for-the-bad-version",
+    "seconds": 1.97,
+    "mouth": "0931970427984775202148938787368842212000"
+  },
+  "So somebody changes Git back too.": {
+    "file": "say-so-somebody-changes-git-back-too",
+    "seconds": 1.88,
+    "mouth": "01783389997942176556207318530015421000"
+  },
+  "In prod, only one pod of four had the bug.": {
+    "file": "say-in-prod-only-one-pod-of-four-had-the-bug",
+    "seconds": 2.5,
+    "mouth": "089214755441000799999467871155412354311304041100000"
+  },
+  "Late at night. One tiny fix.": {
+    "file": "say-late-at-night-one-tiny-fix",
+    "seconds": 1.5,
+    "mouth": "0698689761000049937762031132000"
+  },
+  "“Who needs a pipeline?”": {
+    "file": "say-who-needs-a-pipeline",
+    "seconds": 1.21,
+    "mouth": "0378986491379812785210000"
+  },
+  "The image skips Build and Security.": {
+    "file": "say-the-image-skips-build-and-security",
+    "seconds": 1.78,
+    "mouth": "064999632148021187753593340065321000"
+  },
+  "Its name goes into Git by hand.": {
+    "file": "say-its-name-goes-into-git-by-hand",
+    "seconds": 1.78,
+    "mouth": "072579879975198467615408530542111000"
+  },
+  "Argo CD tries to start it …": {
+    "file": "say-argo-cd-tries-to-start-it",
+    "seconds": 1.79,
+    "mouth": "079939952267816550146640332276422000"
+  },
+  "No signature, no entry.": {
+    "file": "say-no-signature-no-entry",
+    "seconds": 1.65,
+    "mouth": "059954556941354200068947721221000"
+  },
+  "“That is awkward.”": {
+    "file": "say-that-is-awkward",
+    "seconds": 1.12,
+    "mouth": "01797865289921155210000"
+  },
+  "“Second try. I sign it myself.”": {
+    "file": "say-second-try-i-sign-it-myself",
+    "seconds": 2.23,
+    "mouth": "002970652199983210003852587753455115972000000"
+  },
+  "The cluster tries it again.": {
+    "file": "say-the-cluster-tries-it-again",
+    "seconds": 1.39,
+    "mouth": "0722893319811689587535222100"
+  },
+  "A real signature …": {
+    "file": "say-a-real-signature",
+    "seconds": 0.89,
+    "mouth": "086899747571342100"
+  },
+  "… but it does not name our pipeline.": {
+    "file": "say-but-it-does-not-name-our-pipeline",
+    "seconds": 1.9,
+    "mouth": "000988505854997379888771116601332110000"
+  },
+  "Refused again.": {
+    "file": "say-refused-again",
+    "seconds": 0.97,
+    "mouth": "07921798528275333000"
+  },
+  "The old version runs on as if nothing happened.": {
+    "file": "say-the-old-version-runs-on-as-if-nothing-ha",
+    "seconds": 2.66,
+    "mouth": "054499810997377647799554433200075750584056335202111000"
+  },
+  "Git goes back to the version that works.": {
+    "file": "say-git-goes-back-to-the-version-that-works",
+    "seconds": 1.99,
+    "mouth": "0398200896219640144718872976523421012100"
+  },
+  "Next time, with a pull request.": {
+    "file": "say-next-time-with-a-pull-request",
+    "seconds": 1.74,
+    "mouth": "08980324888984547016987504951121100"
+  },
+  "News: a package called tiny-parser has a security hole.": {
+    "file": "say-news-a-package-called-tiny-parser-has-a",
+    "seconds": 3.29,
+    "mouth": "099999842100056139607612148311689602763245430544334005774422421100"
+  },
+  "Security: “Do we run it? The SBOMs know.”": {
+    "file": "say-security-do-we-run-it-the-sboms-know",
+    "seconds": 1.88,
+    "mouth": "27797887941100009879530866663574211000"
+  },
+  "“Found: the backend, in dev, staging and prod.”": {
+    "file": "say-found-the-backend-in-dev-staging-and-pro",
+    "seconds": 2.7,
+    "mouth": "055776000099950398977962643210351018772676520042100000"
+  },
+  "Nothing stops by itself. A person decides.": {
+    "file": "say-nothing-stops-by-itself-a-person-decides",
+    "seconds": 2.24,
+    "mouth": "089179821960166521343100053189469662542211000"
+  },
+  "The developers update the package and merge.": {
+    "file": "say-the-developers-update-the-package-and-me",
+    "seconds": 2.2,
+    "mouth": "04949994189540068008704125405413477632101100"
+  },
+  "Same pipeline: build, scan, sign.": {
+    "file": "say-same-pipeline-build-scan-sign",
+    "seconds": 2.3,
+    "mouth": "0159995268503543320008998232004766632763221100"
+  },
+  "Kargo brings it to dev.": {
+    "file": "say-kargo-brings-it-to-dev",
+    "seconds": 1.39,
+    "mouth": "0169629823889441323632110000"
+  },
+  "Dev has the fix. Now a release for prod.": {
+    "file": "say-dev-has-the-fix-now-a-release-for-prod",
+    "seconds": 2.46,
+    "mouth": "07985137425206510121000499998786872216104642210000"
+  },
+  "A fix raises the last number: 1.2.1.": {
+    "file": "say-a-fix-raises-the-last-number",
+    "seconds": 2.75,
+    "mouth": "0009413179935526567521442210001899813982238138413221100"
+  },
+  "Staging works, so you approved it for prod.": {
+    "file": "say-staging-works-so-you-approved-it-for-pro",
+    "seconds": 2.39,
+    "mouth": "011977268966520210001599950158725404401753211000"
+  },
+  "Prod gets the fix pod by pod, with the same checks.": {
+    "file": "say-prod-gets-the-fix-pod-by-pod-with-the-sa",
+    "seconds": 3.03,
+    "mouth": "0287875397030608311036652761144333000049094329999324510011000"
+  },
+  "Checked again: the bad version is gone.": {
+    "file": "say-checked-again-the-bad-version-is-gone",
+    "seconds": 2.15,
+    "mouth": "0258117297664000092979835984588540684211100"
+  },
+  "Git says: four pods in prod.": {
+    "file": "say-git-says-four-pods-in-prod",
+    "seconds": 1.95,
+    "mouth": "069514597742100009952688827831764221000"
+  },
+  "Somebody in Operations sets it to two, by hand.": {
+    "file": "say-somebody-in-operations-sets-it-to-two-by",
+    "seconds": 3.0,
+    "mouth": "0279999689976045664223342000016912601402577640016531542110000"
+  },
+  "Two pods stop.": {
+    "file": "say-two-pods-stop",
+    "seconds": 1.11,
+    "mouth": "02992477962216633200000"
+  },
+  "Argo CD sees that the cluster differs from Git.": {
+    "file": "say-argo-cd-sees-that-the-cluster-differs-fr",
+    "seconds": 2.96,
+    "mouth": "099939953278467622343332100047361196118748147520565185100000"
+  },
+  "It brings both pods back.": {
+    "file": "say-it-brings-both-pods-back",
+    "seconds": 1.53,
+    "mouth": "0815999317972003555230642100000"
+  },
+  "Operations: “Want two? Change it in Git.”": {
+    "file": "say-operations-want-two-change-it-in-git",
+    "seconds": 2.13,
+    "mouth": "0997410198777510002298786873988636853010000"
+  },
+  "Then everybody sees who did it, and can undo it.": {
+    "file": "say-then-everybody-sees-who-did-it-and-can-u",
+    "seconds": 2.5,
+    "mouth": "059459267297452335542351562320004944667993733101000"
+  }
+}

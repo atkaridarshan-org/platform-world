@@ -1,0 +1,270 @@
+:root {
+  color-scheme: dark;
+  --screen: #0d1030;
+  --tile: #1b1f45;
+  --line: #3a3f78;
+  --text: #f3f1ff;
+  --soft: #b9b7dd;
+  --accent: #ffb35c;
+  --ink: #1c1440;
+  --edge: 16px;
+  --mono: ui-monospace, Menlo, monospace;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; overflow: hidden; background: #05061a; color: var(--text); font: 400 17px/1.5 'Helvetica Neue', Inter, Arial, sans-serif; }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+h1, h2, h3, p, dl, dd, ol, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+[hidden] { display: none; }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.scrolls { overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+
+:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+canvas:focus-visible { outline-offset: -4px; }
+h1:focus, h2:focus, .scrolls:focus { outline: none; }
+
+/* What says something about the picture */
+.caption, body > .simulated { position: fixed; pointer-events: none; text-shadow: 0 1px 3px rgb(0 0 0 / 0.8); }
+.caption { inset: auto 0 5%; text-align: center; font-size: clamp(20px, 2.1vw, 34px); font-weight: 600; line-height: 1.25; padding: 0 8%; }
+.caption span { display: inline-block; padding: 0.22em 0.7em 0.28em; border-radius: 0.5em; background: rgb(10 9 34 / 0.72); text-wrap: balance; }
+.caption span:empty { display: none; }
+body > .simulated { right: var(--edge); bottom: 14px; padding: 2px 8px; border-radius: 8px; background: rgb(10 9 34 / 0.72); font-size: 13px; }
+body:has(.portal, .tool) .caption { display: none; }
+/* In front of the whole office the top has one link, also before Backstage opens */
+body:has(.top > :only-child) > .simulated { left: var(--edge); right: auto; top: 22px; bottom: auto; }
+
+/* What can be pressed */
+button, a.plain { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 18px; border: 0; border-radius: 22px; background: var(--screen); color: var(--text); font: 600 16px/1.2 'Helvetica Neue', Inter, Arial, sans-serif; text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color 120ms, scale 120ms; }
+button:hover, a.plain:hover { background: #262b5e; }
+button:active, a.plain:active { scale: 0.96; }
+button.accent { background: var(--accent); color: var(--ink); font-weight: 700; padding: 0 24px; }
+button.accent:hover { background: #ffc885; }
+button.round { padding: 0; width: 44px; }
+.panel button.round, .text .plain { background: var(--tile); }
+.panel button.round:hover, .text .plain:hover { background: #30366f; }
+a:not(.plain) { color: #ffcb8f; text-underline-offset: 3px; }
+a:not(.plain):hover { color: #fff; }
+a .icon { width: 16px; height: 16px; margin-left: 2px; vertical-align: -2px; }
+
+.bar, .run, .top { position: fixed; display: flex; gap: 8px; }
+.ends { display: flex; gap: 8px; }
+.bar { left: var(--edge); top: var(--edge); }
+.bar .name { width: 142px; padding: 0 8px; }
+.run { left: calc(var(--edge) + 262px); top: var(--edge); }
+.top { right: var(--edge); top: var(--edge); }
+
+/* Facts */
+dt { color: var(--soft); }
+.versions { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 8px; }
+.versions > div { padding: 8px 12px 10px; border-radius: 10px; background: var(--tile); }
+.versions dt { font-size: 15px; }
+.versions dd { color: var(--soft); font-size: 13px; line-height: 1.4; }
+.versions dd.version { color: var(--text); font: 600 16px/1.3 var(--mono); overflow-wrap: anywhere; }
+.versions dd.good { color: #7fe0a4; }
+.versions dd.waits, .canary { color: var(--accent); }
+.canary { margin-top: 8px; font-size: 15px; line-height: 1.35; }
+.tools { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 12px; }
+.tools button { padding: 0 6px; border-radius: 10px; background: none; box-shadow: inset 0 0 0 1px var(--line); font-size: 15px; }
+code { font: 0.86em/1.4 var(--mono); overflow-wrap: anywhere; }
+.path { color: var(--soft); }
+pre { margin: 8px 0 0; padding: 12px; overflow-x: auto; border-radius: 10px; background: #080a1e; font: 13px/1.5 var(--mono); }
+summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; font-weight: 600; }
+summary::before { content: '+'; width: 20px; font-weight: 700; color: var(--accent); }
+details[open] > summary::before { content: '–'; }
+
+/* Backstage lies below the office and leaves all of it visible */
+.portal { position: fixed; left: 0; right: 0; bottom: 20px; margin: 0 auto; width: min(1080px, 100vw - 2 * var(--edge)); max-height: calc(100dvh - 92px); overflow-y: auto; scrollbar-width: thin; display: grid; grid-template-columns: 1fr 1.25fr; gap: 28px; padding: 18px 24px 20px; background: var(--screen); border-radius: 14px; box-shadow: 0 10px 30px rgb(0 0 10 / 0.5); animation: appear 320ms; }
+.portal.late { animation: appear 240ms 1s backwards; }
+@keyframes appear { from { opacity: 0; } }
+.portal > * { min-width: 0; }
+.crumbs { display: flex; gap: 10px; align-items: baseline; color: var(--soft); font-size: 15px; }
+.crumbs b { color: var(--text); font-size: 17px; }
+.portal h1 { font-size: 26px; line-height: 1.2; letter-spacing: -0.01em; }
+.about { margin-bottom: 12px; color: var(--soft); font-size: 15px; line-height: 1.4; }
+.ask .accent { width: 100%; min-height: 50px; margin-top: 12px; border-radius: 25px; font-size: 18px; }
+.offers { display: grid; gap: 8px; }
+.ask header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.ask header .look { flex: none; }
+/* The stories are a list: the kind, the name, and what there is to see */
+.ask .groups { display: grid; gap: 6px; margin-top: 8px; }
+.ask .accent + .groups { margin-top: 12px; }
+.ask .groups section { display: grid; grid-template-columns: 62px 1fr; }
+.ask .groups h2 { padding-top: 12px; color: var(--soft); font-size: 15px; font-weight: 600; line-height: 1.3; }
+.ask .offers { gap: 4px; }
+.ask .look { background: none; color: var(--soft); }
+.ask .look:hover { background: var(--tile); color: var(--text); }
+.offers button { width: 100%; background: var(--tile); }
+.offers button:hover { background: #30366f; }
+.ask .offers button { justify-content: flex-start; padding: 0 14px; border-radius: 10px; text-align: left; }
+.ask .offers b { flex: 0 0 158px; }
+.offers span { color: var(--soft); font-weight: 400; }
+.ask .offers span { font-size: 14px; white-space: normal; }
+.offers .first { background: var(--accent); color: var(--ink); }
+.offers .first:hover { background: #ffc885; }
+.offers .first span { color: var(--ink); }
+.text .offers { margin: 8px 0 20px; }
+.text .groups h2 { margin: 20px 0 0; font-size: 20px; }
+.text .offers button { flex-wrap: wrap; justify-content: flex-start; gap: 2px 10px; min-height: 52px; padding: 10px 20px; text-align: left; white-space: normal; }
+.approve { box-shadow: 0 0 0 4px rgb(255 179 92 / 0.35); }
+
+/* Find out why, and what stands next to a big screen */
+.cause h2 { margin-bottom: 8px; font-size: 20px; line-height: 1.25; }
+.tool .scrolls > p, .line p { margin-bottom: 10px; }
+.tool .accent { width: 100%; }
+.toggle { margin-bottom: 10px; background: var(--tile); }
+.toggle[aria-pressed='true'] { box-shadow: inset 0 0 0 2px var(--accent); }
+.line { padding: 10px 12px 2px; margin-bottom: 10px; border-radius: 10px; background: #3b1730; }
+.lines { font: 13px/1.4 var(--mono); }
+.lines button { width: 100%; justify-content: flex-start; gap: 8px; margin-bottom: 4px; padding: 0 10px; border-radius: 8px; background: var(--tile); font: inherit; }
+.lines button b { color: #ff9dab; }
+.lines button[aria-pressed='true'] { box-shadow: inset 0 0 0 2px var(--accent); }
+.lines span { display: block; padding: 6px 10px; color: var(--soft); overflow-wrap: anywhere; }
+
+/* The details of a team or a thing */
+.panel { position: fixed; right: var(--edge); top: 76px; width: min(384px, 40vw); max-height: calc(100dvh - 76px - max(110px, 14dvh)); display: flex; flex-direction: column; border-radius: 14px; background: var(--screen); box-shadow: 0 10px 30px rgb(0 0 10 / 0.5); }
+.panel header { display: flex; justify-content: space-between; gap: 12px; padding: 16px 14px 10px 20px; }
+.panel h2 { font-size: 24px; line-height: 1.2; }
+.panel header p { color: var(--soft); font-size: 16px; }
+.panel .scrolls { padding: 0 20px 14px; font-size: 16px; }
+.now { margin-bottom: 12px; padding: 10px 12px; border-radius: 10px; background: var(--tile); overflow-wrap: anywhere; }
+.now b { margin-right: 4px; color: var(--accent); }
+.real { margin-top: 10px; color: var(--soft); }
+.owner { margin-top: 10px; color: var(--soft); }
+.owner b { color: var(--text); }
+li a { display: inline-block; padding: 9px 0; }
+.links li:not(:has(a)) { padding: 6px 0; }
+.links code { display: block; }
+
+/* The map of Kargo */
+.lanes { display: grid; gap: 8px; margin-bottom: 12px; }
+.lanes > div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.lanes button { display: grid; justify-items: start; gap: 2px; min-height: 60px; padding: 8px 10px; border-radius: 10px; background: var(--tile); white-space: normal; text-align: left; }
+.lanes button:hover { background: #30366f; }
+.lanes button[aria-pressed='true'] { box-shadow: inset 0 0 0 2px var(--accent); }
+.lanes span { font: 600 12px/1.3 var(--mono); overflow-wrap: anywhere; }
+.lanes small { color: var(--soft); font-size: 13px; font-weight: 400; }
+.stages { margin-top: 10px; }
+.stages dt { font-weight: 600; }
+.stages dd { margin-bottom: 6px; }
+
+/* A question that nobody has to ask */
+.why { position: fixed; right: var(--edge); bottom: 48px; z-index: 1; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+#answer { width: min(340px, 100vw - 2 * var(--edge)); padding: 14px 18px; border-radius: 14px; background: var(--screen); box-shadow: 0 10px 30px rgb(0 0 10 / 0.5); font-size: 16px; max-height: calc(100dvh - 176px); overflow-y: auto; }
+#answer a { display: inline-block; margin-top: 8px; font-size: 14px; overflow-wrap: anywhere; }
+.reason { margin-top: 12px; }
+
+/* The one main action is below the line that asks for it */
+@media (min-aspect-ratio: 1) and (min-height: 501px) {
+  .run .accent { position: fixed; left: 50%; bottom: 4.5%; translate: -50%; min-height: 54px; padding: 0 34px; border-radius: 27px; font-size: 19px; }
+  body:has(.run .accent) .caption { bottom: calc(4.5% + 66px); }
+}
+/* A tall screen: what can be pressed is near the thumb */
+@media (max-aspect-ratio: 1) {
+  :root { --edge: 12px; --below: max(12px, env(safe-area-inset-bottom)); }
+  .bar { right: calc(var(--edge) + 52px); top: auto; bottom: var(--below); }
+  .bar .name { flex: 1; width: auto; }
+  .run { left: auto; right: var(--edge); top: auto; bottom: var(--below); }
+  .run .round + .round { display: none; }
+  /* The one main action has a line of its own above the bar */
+  .run .accent { position: fixed; left: var(--edge); right: var(--edge); bottom: calc(var(--below) + 52px); }
+  .bar:not(:has(+ .run .round)) { right: var(--edge); }
+  .top { left: var(--edge); justify-content: space-between; }
+  .top:has(> :only-child) { justify-content: flex-end; }
+  body > .simulated { right: auto; left: var(--edge); top: 66px; bottom: auto; }
+  .caption { bottom: calc(var(--below) + 60px); padding: 0 var(--edge); }
+  body:has(.run .accent) .caption { bottom: calc(var(--below) + 112px); }
+  body:has(.panel) .caption { top: 94px; bottom: auto; font-size: 18px; }
+
+  /* The people have more than half of the height. The versions are in the room as well. */
+  .portal { bottom: var(--below); grid-template-columns: 1fr; gap: 6px; padding: 12px 14px 14px; font-size: 16px; line-height: 1.35; }
+  .portal h1 { font-size: 22px; }
+  .portal .about { display: none; }
+  .portal .versions { grid-template-columns: repeat(3, auto); gap: 6px; margin-top: 4px; }
+  .portal .versions > div { padding: 4px 8px 5px; }
+  .portal .versions dt { font-size: 13px; line-height: 1.4; }
+  .portal .versions > div { display: flex; flex-wrap: wrap; gap: 0 5px; align-items: baseline; align-content: start; }
+  .portal .versions dd { font-size: 12px; }
+  /* The name and the version, and below them how it is */
+  .portal .versions dd.version { flex: 1 0 60%; font-size: 12px; white-space: nowrap; }
+  .portal .versions dd:not(.version) { white-space: nowrap; }
+  .portal .versions dd span { display: none; }
+  .ask .accent { margin-top: 10px; }
+  /* Under the buttons at the top, and the answer opens downwards */
+  .why { top: 64px; bottom: auto; flex-direction: column-reverse; justify-content: flex-end; }
+  .panel { left: var(--edge); right: var(--edge); top: auto; bottom: calc(var(--below) + 56px); width: auto; max-height: 44dvh; }
+  body:has(.run .accent) .panel { bottom: calc(var(--below) + 108px); max-height: 40dvh; }
+}
+/* On a phone each kind is a column with names only */
+@media (max-aspect-ratio: 1), (max-height: 500px) {
+  .tools { gap: 6px; margin-top: 6px; }
+  .tools button { padding: 0 2px; font-size: 14px; }
+  .ask .groups { grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 4px; }
+  .ask .accent + .groups { margin-top: 8px; }
+  .ask .groups section { display: block; }
+  .ask .groups h2 { margin-bottom: 2px; padding: 0; font-size: 14px; }
+  .ask .offers button { justify-content: center; padding: 4px 6px; font-size: 15px; text-align: center; white-space: normal; }
+  .ask .offers b { flex: initial; }
+  .ask .offers span { display: none; }
+  .ask header .look { padding: 0 6px; font-size: 15px; }
+}
+/* A short phone keeps the room for the office */
+@media (max-aspect-ratio: 1) and (max-height: 700px) {
+  .ask header span, .crumbs { display: none; }
+}
+/* A phone on its side */
+@media (min-aspect-ratio: 1) and (max-height: 500px) {
+  .portal { left: auto; right: var(--edge); bottom: 12px; width: min(300px, 48vw); max-height: calc(100dvh - 84px); grid-template-columns: 1fr; gap: 4px; padding: 10px 14px 12px; font-size: 15px; line-height: 1.3; }
+  .portal :is(.about, .crumbs), .ask header span { display: none; }
+  .portal .versions { gap: 6px; }
+  .portal .versions > div { padding: 4px 6px; }
+  .portal .versions dt { font-size: 13px; }
+  .portal .versions dd, .portal .versions dd.version { font-size: 11px; }
+  .portal .versions dd span { display: none; }
+  .portal h1 { font-size: 19px; }
+  .ask .accent { min-height: 44px; margin-top: 8px; }
+  .panel { top: 68px; max-height: calc(100dvh - 80px); }
+  body:has(.panel) .caption { right: 40vw; }
+}
+
+/* The buttons do not fit next to each other */
+@media (min-aspect-ratio: 1) and (max-width: 860px) {
+  /* The words stand above the label, and end before the question */
+  .caption { bottom: 44px; padding: 0 104px; }
+  .run { left: var(--edge); top: calc(var(--edge) + 52px); }
+}
+/* A page that is enlarged a lot */
+@media (min-aspect-ratio: 1) and (max-width: 560px) {
+  :root { --edge: 10px; }
+  .top { left: var(--edge); }
+  .top:has(> :only-child) { justify-content: flex-end; }
+  .bar { top: calc(var(--edge) + 48px); }
+  .run { top: calc(var(--edge) + 96px); }
+  .portal { left: var(--edge); right: var(--edge); bottom: 8px; width: auto; max-height: calc(100dvh - 68px); }
+  .panel { left: var(--edge); top: 8px; width: auto; max-height: calc(100dvh - 16px); z-index: 1; }
+  body:has(.panel) .caption { display: none; }
+  .why:has(#answer) { inset: 8px; }
+  #why { flex: 1; min-height: 0; width: 100%; }
+  .why #answer { width: 100%; height: 100%; max-height: none; }
+  .caption { padding: 0 104px 0 var(--edge); font-size: 16px; }
+  body:has(.top > :only-child) > .simulated { top: 20px; right: auto; bottom: auto; left: var(--edge); }
+}
+/* The same in words */
+/* Without JavaScript the words of the noscript element are there instead */
+:is(.reading, :has(noscript > main)), :is(.reading, :has(noscript > main)) body { height: auto; overflow: auto; }
+:is(.reading, :has(noscript > main)) :is(canvas, .caption, body > .simulated) { display: none; }
+.text { max-width: 720px; margin: 0 auto; padding: 20px 20px 80px; font-size: 18px; }
+.text > header { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 32px; font-size: 16px; }
+.text > header a { display: inline-flex; align-items: center; min-height: 44px; }
+.text h1 { font-size: 42px; line-height: 1.1; }
+.text h2 { margin: 44px 0 12px; font-size: 26px; line-height: 1.2; }
+.text h3 { margin: 32px 0 8px; font-size: 21px; line-height: 1.3; }
+.text small { display: block; color: var(--soft); font-size: 16px; font-weight: 400; }
+.lead { margin: 12px 0; font-size: 21px; line-height: 1.45; }
+.failed { margin-bottom: 20px; padding: 12px 16px; border-radius: 10px; background: var(--tile); }
+.story { min-height: 3em; padding-left: 1.6em; }
+.story li { padding: 3px 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { transition: none !important; animation: none !important; }
+}
