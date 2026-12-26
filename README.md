@@ -73,4 +73,8 @@ The script reads the captions from the stories, so run it again after you change
 
 There are no 3D model or image files. Every character, desk and screen is made in code.
 
-[BRIEF.md](BRIEF.md) has the direction, the facts and the decisions. [GLOSSARY.md](GLOSSARY.md) says what the words mean.
+[GLOSSARY.md](GLOSSARY.md) says what the words mean.
+
+## Licence
+
+[MIT](LICENSE)
