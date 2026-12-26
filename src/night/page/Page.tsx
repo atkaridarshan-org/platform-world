@@ -13,7 +13,7 @@ import { type Excerpt, excerpts } from './excerpts'
 import { addressOf, component, facts, linked, stageFacts } from './facts'
 import { Cause, FindOut, type Tool, ToolBody, toolIds, ToolPanel, tools } from './Tools'
 
-/** A link to a file of the platform, or only its name while the repositories are private */
+/** A link to a file of the platform, or only its name while the links are off */
 export function Source({ path, label }: { path: string; label?: string }) {
   if (linked) return <a href={addressOf(path)} target="_blank" rel="noreferrer">{label ?? path}<Icon name="away" /><span className="unseen"> (opens in a new tab)</span></a>
   return <>{label && <>{label} </>}<code className="path">{path.replace(/#.*/, '')}</code></>

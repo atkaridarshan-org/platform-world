@@ -5,7 +5,7 @@ import type { Stage } from '../screens'
 import { excerpts, type Excerpt } from './excerpts'
 import { gitLine, imageLine, pipelineLines, podsLine, pullRequestLine, refusedIn, trafficLine } from './states'
 
-/** The one setting for links to the repositories. They are private, so for most visitors a link would lead nowhere. */
+/** The one setting for links to the repositories. Off by default, and on in the published page. */
 export const linked = import.meta.env.VITE_REPO_LINKS === 'on'
 const org = 'https://github.com/atkaridarshan-org'
 /** The address of a file as it is written here, `repository/path`, or of a whole repository */

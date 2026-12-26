@@ -54,7 +54,7 @@ Then open the address that it prints.
 | `npm run test:browsers` | The same in Firefox and in the engine of Safari. Needs `npx playwright install firefox webkit` once, and does not run in CI |
 | `npm run build`, `npm run size` | The build, and that it stays below 350 kB. The sound is reported separately |
 
-Links to the repositories of the platform are off, because those are private: the page names the files instead. Build with `VITE_REPO_LINKS=on` to turn them on.
+The published page links to the files in the repositories of the platform. Everywhere else the links are off, and the page only names the files. Build with `VITE_REPO_LINKS=on` to turn them on.
 
 ## Sound
 
